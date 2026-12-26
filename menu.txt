@@ -1,0 +1,35 @@
+SAFFRON COURTYARD - MENU
+All prices are in Pakistani Rupees (PKR), including tax.
+
+STARTERS
+S1 - Chicken Corn Soup - Rs. 450
+S2 - Vegetable Spring Rolls (6 pieces) - Rs. 550
+S3 - Dahi Baray - Rs. 400
+S4 - Fish Fingers (8 pieces) - Rs. 950
+
+MAIN COURSE
+M1 - Chicken Karahi (Half) - Rs. 1400
+M2 - Mutton Karahi (Half) - Rs. 2600
+M3 - Chicken Biryani (Single) - Rs. 550
+M4 - Daal Makhani (Vegetarian) - Rs. 700
+M5 - Grilled Chicken with Vegetables - Rs. 1250
+M6 - Beef Burger with Fries - Rs. 900
+M7 - Vegetable Alfredo Pasta - Rs. 1100
+
+BBQ AND BREADS
+B1 - Chicken Tikka (Quarter) - Rs. 500
+B2 - Seekh Kebab Beef (4 pieces) - Rs. 900
+B3 - Malai Boti (8 pieces) - Rs. 950
+R1 - Tandoori Roti - Rs. 40
+R2 - Garlic Naan - Rs. 180
+
+DESSERTS
+D1 - Gulab Jamun (4 pieces) - Rs. 350
+D2 - Kheer - Rs. 300
+D3 - Chocolate Brownie - Rs. 500
+
+DRINKS
+K1 - Mint Margarita - Rs. 350
+K2 - Sweet or Salted Lassi - Rs. 300
+K3 - Soft Drink (345ml) - Rs. 150
+K4 - Mineral Water (500ml) - Rs. 80

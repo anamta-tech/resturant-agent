@@ -1,0 +1,20 @@
+TABLE INFORMATION - SAFFRON COURTYARD
+
+Table 1: 2 seats, Indoor
+Table 2: 2 seats, Indoor
+Table 3: 2 seats, Indoor
+
+Table 4: 4 seats, Indoor
+Table 5: 4 seats, Indoor
+Table 6: 4 seats, Indoor
+Table 7: 4 seats, Indoor
+
+Table 8: 6 seats, Family Hall
+Table 9: 6 seats, Family Hall
+
+Table 10: 10 seats, Private Room
+
+RESERVATION RULE:
+Assign the smallest available table that can accommodate the party size.
+Never double-book the same table during overlapping reservation times.
+Each reservation lasts 90 minutes.

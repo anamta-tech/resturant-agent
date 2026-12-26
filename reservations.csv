@@ -1,0 +1,5 @@
+reservation_id,name,email,date,start_time,party_size,table_no,status
+RES-73266866,Second Customer,second@example.com,2026-12-27,19:00,4,4,confirmed
+RES-A8815B75,Test Customer,test@example.com,2026-12-27,19:00,4,5,confirmed
+RES-A1C11F42,Third Customer,third@example.com,2026-12-27,19:00,4,6,confirmed
+RES-CE7D7991,Small Party,small@example.com,2026-12-27,20:00,2,1,confirmed

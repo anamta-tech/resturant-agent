@@ -1,0 +1,35 @@
+SAFFRON COURTYARD - RESTAURANT POLICIES
+
+ORDER POLICY
+- Minimum home delivery order is Rs. 800 before delivery fee.
+- Maximum quantity is 20 per menu item.
+- Orders are placed only after customer confirms items, total and delivery address.
+- Orders can be cancelled within 5 minutes.
+
+RESERVATION POLICY
+- Each reservation lasts 90 minutes.
+- Reservations can be made up to 30 days in advance.
+- No overlapping reservations on the same table.
+- The smallest available table that fits the party size will be assigned.
+- Tables cannot be joined.
+- Parties larger than 10 must contact the manager.
+- Tables are held for 15 minutes after reservation start time.
+- Cancellation must be made at least 2 hours in advance.
+- No booking fee.
+
+COMPLAINT POLICY
+- A valid Order ID is required to submit a complaint.
+- Complaints must be submitted within 24 hours.
+- Manager reviews complaints within 2 working days.
+- The AI agent cannot promise refunds, discounts or free items.
+
+FOOD AND ALLERGEN POLICY
+- Vegetarian options include vegetable spring rolls, dahi baray, daal makhani and vegetable Alfredo pasta.
+- Desserts and drinks may also have vegetarian options.
+- Chocolate brownie contains egg.
+- The kitchen handles nuts, gluten, dairy, egg, fish and soy.
+- No dish can be guaranteed allergen-free.
+
+OTHER INFORMATION
+- Free parking is available for dine-in customers.
+- For information not available in the knowledge base, the agent should politely suggest contacting the restaurant manager.

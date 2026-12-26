@@ -1,0 +1,39 @@
+RESTAURANT NAME: Saffron Courtyard
+
+ADDRESS: Block 4, Clifton, Karachi, Pakistan
+
+TIME ZONE: Pakistan Standard Time (PKT)
+
+OPENING HOURS:
+Saturday to Thursday: 12:00 PM to 11:00 PM
+Friday: 2:00 PM to 11:00 PM
+
+SERVICES:
+1. Dine-in
+2. Table reservations
+3. Home delivery
+
+FOOD POLICY:
+All meat served is Halal.
+Alcohol is not served.
+
+PAYMENT METHODS:
+Dine-in: Cash and Card
+Home delivery: Cash on Delivery (COD)
+
+DELIVERY AREAS:
+Clifton: Rs. 100 delivery fee
+DHA: Rs. 150 delivery fee
+Saddar: Rs. 200 delivery fee
+PECHS: Rs. 250 delivery fee
+
+MINIMUM DELIVERY ORDER: Rs. 800
+
+DELIVERY TIMING:
+Clifton: 30-40 minutes
+DHA: 35-50 minutes
+Saddar: 40-55 minutes
+PECHS: 45-60 minutes
+
+LAST DELIVERY ORDER: 10:15 PM
+LAST RESERVATION START: 9:30 PM
